@@ -1,0 +1,14 @@
+{
+  "name": "Nghe Nhạc",
+  "short_name": "Nghe Nhạc",
+  "description": "Trình phát nhạc từ tệp trên máy",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d3e5f7",
+  "theme_color": "#123f78",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
